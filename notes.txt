@@ -1,0 +1,4 @@
+Welcome to your Notes App!
+Try adding your first note.
+Assistant demo note
+Hi this side mann
